@@ -1,0 +1,1304 @@
+{
+  "lesson-1": {
+    "paragraphs": [
+      {
+        "text": "📘 What is a computer?",
+        "style": "Heading 2"
+      },
+      {
+        "text": "A computer is an electronic machine that processes instructions and gives accurate results.",
+        "style": "Normal"
+      },
+      {
+        "text": "Definition: \"A computer is an electronic device that takes input, processes it, stores the data, and gives output.  \"",
+        "style": "Normal"
+      },
+      {
+        "text": "Example: Mobile phone, ATM machine, Laptop, Desktop.",
+        "style": "Normal"
+      },
+      {
+        "text": "🖥️ Basic Parts of a Computer",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Input Devices: Devices that send data or commands to the computer.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Keyboard, Mouse, Scanner, Microphone",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Output Devices: Devices that show or give results from the computer.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Monitor, Printer, Speakers",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Processing Unit: CPU (Central Processing Unit)\n CPU: It processes all data. It is called the brain of the computer.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Storage Devices:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Used to save data in the computer, either permanently or temporarily.\nHard Drive, USB, CD/DVD, SSD",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "🧩 Types of Computers:",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Desktop Computer:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "A computer that is used on a desk. It is not portable and is mostly used at homes, schools, and offices.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Laptop:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "A small, portable computer that you can carry anywhere. It has a built-in screen, keyboard, and battery.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Tablet or Smartphone:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Touch-screen devices that can run apps, browse the internet, and are used for communication and media.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Server:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "A powerful computer that stores and shares data with other computers over a network.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Supercomputer:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The fastest and most powerful type of computer. It is used for complex tasks like weather forecasting and space research.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "💾 Hardware vs Software:",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Hardware:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Hardware is the physical parts of a computer that you can see and touch.\nExamples: Monitor, Keyboard, Mouse, CPU, Printer",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "💾 \"If you can touch it, it is hardware.\"",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Software:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Software is a set of instructions or programs that tell the computer what to do. You cannot touch software.\nExamples: MS Word, Windows, Google Chrome, Games",
+        "style": "Normal (Web)"
+      },
+      {
+        "text": "💻 \"If it runs the computer or helps you do work, it is software.\"",
+        "style": "Normal (Web)"
+      },
+      {
+        "text": "✍️ Quick Activity: Fill in the Blanks",
+        "style": "Normal"
+      },
+      {
+        "text": "Hardware can be _______________, but software cannot.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "______________ gives instructions to the computer.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Difference between Hardware and Software:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "⚙️ Operating System (OS):",
+        "style": "Heading 2"
+      },
+      {
+        "text": "An Operating System (OS) is a special software that controls the whole computer.\nIt helps the user and hardware to work together.",
+        "style": "Normal"
+      },
+      {
+        "text": "Agar operating system na ho, to computer chalega hi nahi !",
+        "style": "Normal"
+      },
+      {
+        "text": "💡 What does an Operating System (OS) do?",
+        "style": "Normal"
+      },
+      {
+        "text": "Starts the computer",
+        "style": "Normal"
+      },
+      {
+        "text": "Manages files and folders",
+        "style": "Normal"
+      },
+      {
+        "text": "Runs software and apps",
+        "style": "Normal"
+      },
+      {
+        "text": "Connects hardware like keyboard, mouse, printer",
+        "style": "Normal"
+      },
+      {
+        "text": "Makes everything easy for the user",
+        "style": "Normal"
+      },
+      {
+        "text": "🧾 Famous Examples of Operating System (OS):",
+        "style": "Normal"
+      },
+      {
+        "text": "Windows (used in most schools and offices)",
+        "style": "Normal"
+      },
+      {
+        "text": "Android (used in smartphones and tablets)",
+        "style": "Normal"
+      },
+      {
+        "text": "macOS (used in Apple computers)",
+        "style": "Normal"
+      },
+      {
+        "text": "Linux (used by programmers and servers)",
+        "style": "Normal"
+      },
+      {
+        "text": "⚙️ History of Computer:",
+        "style": "Heading 2"
+      },
+      {
+        "text": "1. Early Age – Before Computers:",
+        "style": "Normal"
+      },
+      {
+        "text": "Abacus:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "A wooden tool with beads, used for counting and small calculations.",
+        "style": "Normal"
+      },
+      {
+        "text": "Napier’s Bones:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Wooden sticks with numbers, used to solve math problems.",
+        "style": "Normal"
+      },
+      {
+        "text": "2. Mechanical Age – Big Ideas Start!",
+        "style": "Normal"
+      },
+      {
+        "text": "Pascaline (1642):",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The first calculator machine made by Blaise Pascal.",
+        "style": "Normal"
+      },
+      {
+        "text": "Jacquard Loom (1801):",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "A machine that made cloth using punched cards.",
+        "style": "Normal"
+      },
+      {
+        "text": "Analytical Engine (1837):",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "An idea by Charles Babbage – first plan for a real computer.",
+        "style": "Normal"
+      },
+      {
+        "text": "3. Electronic Age – Real Computers Start!",
+        "style": "Normal"
+      },
+      {
+        "text": "First Generation (1940–1956)",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Used: Vacuum Tubes\nDefinition: Very big and slow machines. They got hot and used a lot of power.\nExample: ENIAC (Electronic Numerical Integrator And Computer)",
+        "style": "Normal"
+      },
+      {
+        "text": "Second Generation (1956–1963)",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Used: Transistors\nDefinition: Smaller, faster, and cooler computers than the first ones.\nExample: IBM 1401",
+        "style": "Normal"
+      },
+      {
+        "text": "Third Generation (1964–1971)",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Used: Integrated Circuits (ICs)\nDefinition: Chips that could do more work in less time.\nExample: IBM 360",
+        "style": "Normal"
+      },
+      {
+        "text": "Fourth Generation (1971–Now)",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Used: Microprocessors\nDefinition: Computers got very small and affordable. People started using them at home.\nExample: Personal Computers (PCs)",
+        "style": "Normal"
+      },
+      {
+        "text": "Fifth Generation (Now & Future)",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Used: AI (Artificial Intelligence)\nDefinition: Smart computers that can think, talk, and learn like humans.\nExample: Robots, Smart Phones",
+        "style": "Normal"
+      },
+      {
+        "text": "📋 Quick Recap Table:",
+        "style": "Normal"
+      },
+      {
+        "text": "Fill in the Blanks:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "A __________ is an electronic machine that processes data and gives output.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The __________ is known as the brain of the computer.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Hardware can be touched, but __________ cannot.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "__________ is used in smartphones and tablets.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The first generation of computers used __________ tubes.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Match the Following:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Short Questions",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "What is a computer?",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Write the difference between hardware and software.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Name any four types of computers.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "What does an Operating System do?",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Write any two important inventions in the history of computers.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Assignment & Activity:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Take a drawing sheet and draw a desktop computer, also identify hardware and software and label these parts:\nMonitor, CPU, Keyboard, Mouse, Speaker",
+        "style": "List Paragraph"
+      }
+    ],
+    "headings": [
+      "📘 What is a computer?",
+      "🖥️ Basic Parts of a Computer",
+      "🧩 Types of Computers:",
+      "💾 Hardware vs Software:",
+      "⚙️ Operating System (OS):",
+      "⚙️ History of Computer:"
+    ]
+  },
+  "lesson-2": {
+    "paragraphs": [
+      {
+        "text": "📘 What is a Microsoft Word (MS WORD)?",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Microsoft Word (MS Word) is a word processing software. It is used to type, edit, format, and print text documents. You can use MS Word to make school assignments, letters, applications, certificates, and notes.",
+        "style": "Normal"
+      },
+      {
+        "text": "MS Word provides many useful tools like font style, size, bold, underline, colors, tables, and pictures that help make your document look nice and easy to read.",
+        "style": "Normal"
+      },
+      {
+        "text": "It is part of the Microsoft Office package, and is one of the most commonly used software in schools, offices, and homes, even your book is also formatted on this software.",
+        "style": "Normal"
+      },
+      {
+        "text": "Example Uses of MS Word:",
+        "style": "Normal"
+      },
+      {
+        "text": "Writing an essay or story",
+        "style": "Normal"
+      },
+      {
+        "text": "Making a timetable or report card",
+        "style": "Normal"
+      },
+      {
+        "text": "Creating a resume or letter",
+        "style": "Normal"
+      },
+      {
+        "text": "Creating Books and Papers",
+        "style": "Normal"
+      },
+      {
+        "text": "🖥️ MS Word Interface Overview",
+        "style": "Heading 2"
+      },
+      {
+        "text": "The MS Word interface is the screen or layout that you see when you open Microsoft Word. It includes all the tools and areas where you type, edit, and format your document.",
+        "style": "Normal"
+      },
+      {
+        "text": "Here are the main parts of the MS Word interface with short definitions:",
+        "style": "Normal"
+      },
+      {
+        "text": "Here is the demo screen to recognized the above tools",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "📝 Basic Tasks in MS Word",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Here are some basic tasks in MS WORD, which you shown below:",
+        "style": "Normal"
+      },
+      {
+        "text": "Students are encouraged to perform these tasks by practicing them on their own.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "✏️ Text Formatting in MS Word",
+        "style": "Heading 2"
+      },
+      {
+        "text": "🎨 What is Text Formatting?",
+        "style": "Normal"
+      },
+      {
+        "text": "Text formatting means changing the style, size, color, and appearance of the text to make it more attractive and easier to read.",
+        "style": "Normal"
+      },
+      {
+        "text": "MS Word provides many tools for formatting text.",
+        "style": "Normal"
+      },
+      {
+        "text": "✏️ Common Text Formatting Tools:",
+        "style": "Normal"
+      },
+      {
+        "text": "Example Image:",
+        "style": "Normal"
+      },
+      {
+        "text": "✍️ Quick Recap:",
+        "style": "Normal"
+      },
+      {
+        "text": "The shortcut key for bold text is __________.",
+        "style": "Normal"
+      },
+      {
+        "text": "To make the text slanted, we use __________ formatting.",
+        "style": "Normal"
+      },
+      {
+        "text": "__________ adds color behind the text like a marker.",
+        "style": "Normal"
+      },
+      {
+        "text": "Text aligned equally on both sides is called __________ alignment",
+        "style": "Normal"
+      },
+      {
+        "text": "📄 Page Setup and Layout in MS Word",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Page setup means adjusting how your document looks on the page — including its size, margins, spacing, and direction.",
+        "style": "Normal"
+      },
+      {
+        "text": "These settings help prepare your document for printing or presentation.",
+        "style": "Normal"
+      },
+      {
+        "text": "🧾 Main Page Setup Options Table:",
+        "style": "Normal"
+      },
+      {
+        "text": "Example Image:",
+        "style": "Normal"
+      },
+      {
+        "text": "📦 Insert Tools in MS Word:",
+        "style": "Heading 2"
+      },
+      {
+        "text": "In MS Word, Insert Tools are used to add extra things to a document. These tools help make the document more useful and attractive.",
+        "style": "Normal"
+      },
+      {
+        "text": "We can insert the following:",
+        "style": "Normal"
+      },
+      {
+        "text": "Pictures: To add images from computer.",
+        "style": "Normal"
+      },
+      {
+        "text": "Shapes: To insert arrows, boxes, circles, etc.",
+        "style": "Normal"
+      },
+      {
+        "text": "Tables: To show data in rows and columns.",
+        "style": "Normal"
+      },
+      {
+        "text": "Charts: To display information in graph form.",
+        "style": "Normal"
+      },
+      {
+        "text": "Other useful items:",
+        "style": "Normal"
+      },
+      {
+        "text": "Header and Footer: Text that appears at the top (header) or bottom (footer) of every page.",
+        "style": "Normal"
+      },
+      {
+        "text": "Page Number: To show page numbers automatically.",
+        "style": "Normal"
+      },
+      {
+        "text": "Symbols and Equations: To insert special signs and math formulas.",
+        "style": "Normal"
+      },
+      {
+        "text": "These tools are found in the \"Insert\" tab on the MS Word ribbon.",
+        "style": "Normal"
+      },
+      {
+        "text": "Example Image:",
+        "style": "Normal"
+      },
+      {
+        "text": "Fill in the Blanks:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The __________ tab is used to change margins and paper size.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The shortcut key for underline is __________.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The white area where you type is called the __________.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The __________ bar shows document name at the top.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Match the Following:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Short Questions",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "What is Microsoft Word used for?",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "What does the Ribbon contain?",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Define Font Color, Size and Styles.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "What is the use of Page Break?",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Assignment & Activity:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "📄 Task: Open MS Word and try the following tasks:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Create a new document.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Type your name and class.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Make it bold, center aligned, and colored.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Write an Essay on “Independence Day of Pakistan” with full styling.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Save the file with name Practice1.docx.",
+        "style": "List Paragraph"
+      }
+    ],
+    "headings": [
+      "📘 What is a Microsoft Word (MS WORD)?",
+      "🖥️ MS Word Interface Overview",
+      "📝 Basic Tasks in MS Word",
+      "✏️ Text Formatting in MS Word",
+      "📄 Page Setup and Layout in MS Word",
+      "📦 Insert Tools in MS Word:"
+    ]
+  },
+  "lesson-3": {
+    "paragraphs": [
+      {
+        "text": "📘 What is a Microsoft Excel (MS Excel)?",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Microsoft Excel is a spreadsheet software.\nIt is used to store, organize, and calculate data in the form of tables.",
+        "style": "Normal"
+      },
+      {
+        "text": "In Excel, data is written in cells arranged in rows and columns.\nYou can use Excel to do math calculations, make charts, and keep records like marks, fees, and attendance.",
+        "style": "Normal"
+      },
+      {
+        "text": "MS Excel is part of the Microsoft Office package and is used in schools, offices, and businesses.",
+        "style": "Normal"
+      },
+      {
+        "text": "📌 Example Uses of MS Excel:",
+        "style": "Normal"
+      },
+      {
+        "text": "Making a marksheet",
+        "style": "Normal"
+      },
+      {
+        "text": "Creating a budget plan",
+        "style": "Normal"
+      },
+      {
+        "text": "Keeping student attendance",
+        "style": "Normal"
+      },
+      {
+        "text": "Making charts for school data",
+        "style": "Normal"
+      },
+      {
+        "text": "Doing automatic calculations",
+        "style": "Normal"
+      },
+      {
+        "text": "🖥️ Interface of MS Excel",
+        "style": "Heading 2"
+      },
+      {
+        "text": "When you open Excel, you see many parts on the screen. These parts help you enter, organize, and calculate data. Let’s understand the important parts of Excel:",
+        "style": "Normal"
+      },
+      {
+        "text": "✍️ Quick Recap",
+        "style": "Normal"
+      },
+      {
+        "text": "A single page in a workbook is called a _____________.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "A _____________ is the full file in Excel.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The small boxes in Excel are called _____________.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Columns are labeled with ____________, and rows are labeled with ____________.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "We use the _____________ bar to enter formulas.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Here is the demo screen to recognized the above tools",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "📊 Entering Data in MS Excel",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Entering data means typing numbers, words, or formulas into the cells of an Excel sheet.",
+        "style": "Normal"
+      },
+      {
+        "text": "Each small box in Excel is called a cell, and every cell has a unique name like A1, B2, etc.",
+        "style": "Normal"
+      },
+      {
+        "text": "✍️ How to Enter Data:",
+        "style": "Normal"
+      },
+      {
+        "text": "Click on any cell",
+        "style": "Normal"
+      },
+      {
+        "text": "Just click with your mouse on the cell where you want to write.",
+        "style": "Normal"
+      },
+      {
+        "text": "Type your data",
+        "style": "Normal"
+      },
+      {
+        "text": "You can enter numbers (like 45), text (like Name), or formulas (like: =A1+B1).",
+        "style": "Normal"
+      },
+      {
+        "text": "Press Enter",
+        "style": "Normal"
+      },
+      {
+        "text": "Moves the selection down to the next cell in the same column.",
+        "style": "Normal"
+      },
+      {
+        "text": "Press Tab",
+        "style": "Normal"
+      },
+      {
+        "text": "Moves the selection right to the next cell in the same row.",
+        "style": "Normal"
+      },
+      {
+        "text": "🧮 Basic Calculations in MS Excel",
+        "style": "Normal"
+      },
+      {
+        "text": "In Excel, we can do math calculations using formulas.\nAll formulas in Excel start with the “  ” sign.",
+        "style": "Normal"
+      },
+      {
+        "text": "Formulas help us automatically calculate totals, averages, and more.",
+        "style": "Normal"
+      },
+      {
+        "text": "🧾 Examples of Formulas:",
+        "style": "Normal"
+      },
+      {
+        "text": "=5+3\n➤ Adds 5 and 3, and gives result: 8",
+        "style": "Normal"
+      },
+      {
+        "text": "=A1+B1\n➤ Adds the values written in cells A1 and B1",
+        "style": "Normal"
+      },
+      {
+        "text": "=SUM(A1:A5)\n➤ Adds all the values from cell A1 to A5",
+        "style": "Normal"
+      },
+      {
+        "text": "💡 Formula Tip:",
+        "style": "Normal"
+      },
+      {
+        "text": "📌 When you change a number in a cell, the formula updates the result automatically. No need to calculate again!",
+        "style": "Normal"
+      },
+      {
+        "text": "🖍️ Formatting Data in MS Excel",
+        "style": "Normal"
+      },
+      {
+        "text": "Data formatting means changing the appearance of data to make it clear, colorful, and easy to read like MS Word, which we read previously.",
+        "style": "Normal"
+      },
+      {
+        "text": "Excel provides many tools to format data like text style, cell colors, borders, and number styles.",
+        "style": "Normal"
+      },
+      {
+        "text": "🛠️ Common Formatting Tools in Excel:",
+        "style": "Normal"
+      },
+      {
+        "text": "Example Image",
+        "style": "Normal"
+      },
+      {
+        "text": "📈 Charts in MS Excel",
+        "style": "Normal"
+      },
+      {
+        "text": "Charts are special tools in Excel that help to show data in a visual way using shapes like bars, lines, or circles.",
+        "style": "Normal"
+      },
+      {
+        "text": "Charts make it easier to understand, compare, and analyze information.",
+        "style": "Normal"
+      },
+      {
+        "text": "📝 How to Insert a Chart:",
+        "style": "Normal"
+      },
+      {
+        "text": "Select the data you want to show",
+        "style": "Normal"
+      },
+      {
+        "text": "Go to Insert tab",
+        "style": "Normal"
+      },
+      {
+        "text": "Click on the Chart type (Bar, Pie, Line, etc.)",
+        "style": "Normal"
+      },
+      {
+        "text": "📊 Common Types of Charts:",
+        "style": "Normal"
+      },
+      {
+        "text": "Example Images:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "💡 Tips:",
+        "style": "Normal"
+      },
+      {
+        "text": "If you have student marks in Excel, you can use a bar chart to compare marks of different students, Charts turn numbers into pictures for appearance.",
+        "style": "Normal"
+      },
+      {
+        "text": "📐 Important Excel Formulas with Use-cases",
+        "style": "Normal"
+      },
+      {
+        "text": "✍️ Quick Activity",
+        "style": "Normal"
+      },
+      {
+        "text": "Practice all the above formulas by using your own data in MS Excel. Try creating a small table and apply each formula to understand how it works.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Fill in the Blanks:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Excel is a type of _____________ software.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Each small box in Excel is called a _____________.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The symbol used to start a formula is _____________.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "A _____________ chart is used to show parts of a whole.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The _____________ tab is used to insert charts in Excel.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Match the Following:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Short Questions",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "What is Microsoft Excel used for?",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "What is the difference between a cell and a worksheet?",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Write any two basic formulas in Excel with examples.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "How can you apply bold and color formatting in Excel?",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Name any two types of charts and their use.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Assignment & Activity:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "📄 Task: Make a table of 5 student’s marks, Use Excel to:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Add total using =SUM()",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Highlight the top scorer",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Insert a bar chart for comparison",
+        "style": "List Paragraph"
+      }
+    ],
+    "headings": [
+      "📘 What is a Microsoft Excel (MS Excel)?",
+      "🖥️ Interface of MS Excel",
+      "📊 Entering Data in MS Excel"
+    ]
+  },
+  "lesson-4": {
+    "paragraphs": [
+      {
+        "text": "📘 What is HTML?",
+        "style": "Heading 2"
+      },
+      {
+        "text": "HTML stands for Hypertext Markup Language.\nIt is the main language used to create webpages & websites. HTML tells the browser what to show and how to show it.",
+        "style": "Normal"
+      },
+      {
+        "text": "You can use HTML to write headings, paragraphs, images, links, tables, and more on a webpage.",
+        "style": "Normal"
+      },
+      {
+        "text": "In simple words, HTML is like the skeleton of a website.\nJust like your body needs bones to stand, a website needs HTML to take shape.",
+        "style": "Normal"
+      },
+      {
+        "text": "🧾 What can we do with HTML?",
+        "style": "Normal"
+      },
+      {
+        "text": "Write headings & paragraphs",
+        "style": "Normal"
+      },
+      {
+        "text": "Add pictures and videos",
+        "style": "Normal"
+      },
+      {
+        "text": "Create buttons and links",
+        "style": "Normal"
+      },
+      {
+        "text": "Make tables and forms",
+        "style": "Normal"
+      },
+      {
+        "text": "💡 Important Note:",
+        "style": "Normal"
+      },
+      {
+        "text": "HTML is not a programming language. It is a markup language,",
+        "style": "Normal"
+      },
+      {
+        "text": "which means it is used to mark or label parts of content.",
+        "style": "Normal"
+      },
+      {
+        "text": "🖥️ Code Editor (VS Code)",
+        "style": "Heading 2"
+      },
+      {
+        "text": "A code editor is a special software where we write and edit code easily.\nIt is like Notepad, but designed for programmers. It gives colors, suggestions, and auto-complete options for coding.",
+        "style": "Normal"
+      },
+      {
+        "text": "In this book, we are using Visual Studio Code (VS Code) for writing code, because it is modern and easy to use. VS code was made by Microsoft company in April 29, 2015.",
+        "style": "Normal"
+      },
+      {
+        "text": "Here is demo image where HTML code is written in VS CODE:",
+        "style": "Normal"
+      },
+      {
+        "text": "🔧 Why We Use VS Code?",
+        "style": "Normal"
+      },
+      {
+        "text": "It is free and easy to use",
+        "style": "Normal"
+      },
+      {
+        "text": "Supports many coding languages like (HTML, CSS, JS, Python)",
+        "style": "Normal"
+      },
+      {
+        "text": "Gives color coding, tag suggestions, and error hints",
+        "style": "Normal"
+      },
+      {
+        "text": "You can see the result quickly by opening HTML file in browser",
+        "style": "Normal"
+      },
+      {
+        "text": "This is the best tool for Grade 8 students to learn creating websites easily.",
+        "style": "Normal"
+      },
+      {
+        "text": "🌐 Uses of HTML",
+        "style": "Heading 2"
+      },
+      {
+        "text": "HTML is used to build the structure of websites. It helps us decide what to show on a web page — like headings, paragraphs, images, links, and more.",
+        "style": "Normal"
+      },
+      {
+        "text": "It is the foundation of every website on the internet.",
+        "style": "Normal"
+      },
+      {
+        "text": "✅ Common Uses of HTML:",
+        "style": "Normal"
+      },
+      {
+        "text": "For Example, imagine a student wants to create a \"My School\" webpage.\nUsing HTML, they can:",
+        "style": "Normal"
+      },
+      {
+        "text": "🏗️ Structure of an HTML Page",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Every HTML page has a special layout made of tags. This layout tells the browser how to read and display the page correctly.",
+        "style": "Normal"
+      },
+      {
+        "text": "It has a proper start and end — like an essay with heading, body, and closing.",
+        "style": "Normal"
+      },
+      {
+        "text": "🔍 Explanation of Each Tag:",
+        "style": "Normal"
+      },
+      {
+        "text": "💡 Important Tip:",
+        "style": "Normal"
+      },
+      {
+        "text": "The <body> tag is where 90% of your HTML content is written.",
+        "style": "Normal"
+      },
+      {
+        "text": "Never forget to close your tags using “/ ”, like </body>",
+        "style": "Normal"
+      },
+      {
+        "text": "🏗️ Structure of an HTML Page",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Tags are special words written in angle brackets (< >) that tell the browser what to show on the web page.",
+        "style": "Normal"
+      },
+      {
+        "text": "Almost every tag has a start and an end, like:",
+        "style": "Normal"
+      },
+      {
+        "text": "📋 List of Common HTML Tags",
+        "style": "Normal"
+      },
+      {
+        "text": "These are some of the most commonly used HTML tags.",
+        "style": "Normal"
+      },
+      {
+        "text": "🔧 Extra Tip:",
+        "style": "Normal"
+      },
+      {
+        "text": "Tag names are not case-sensitive, but lowercase is recommended.",
+        "style": "Normal"
+      },
+      {
+        "text": "Use double quotes (\" \" ) inside attributes like href or src.",
+        "style": "Normal"
+      },
+      {
+        "text": "🖼️ Structure of an HTML Page",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Images make the webpage attractive and visual, while links connect one page to another or to other websites. They are very important in real websites.",
+        "style": "Normal"
+      },
+      {
+        "text": "Adding Images in HTML (<img>)",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The <img> tag is used to show an image on a webpage.\nIt has no closing tag (self-closing).",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "📌 Attributes:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "src: Image file location",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "alt: Text if image is not loaded",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "width & height: Optional size settings",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Adding Links in HTML  (<a href=\"\">)",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The <a> tag (anchor tag) is used to create clickable links.",
+        "style": "Normal"
+      },
+      {
+        "text": "📌 Attributes:",
+        "style": "Normal"
+      },
+      {
+        "text": "href: The website/page you want to open",
+        "style": "Normal"
+      },
+      {
+        "text": "target=\"_blank\": Opens link in new tab (optional)",
+        "style": "Normal"
+      },
+      {
+        "text": "✍️ Formatting Text with HTML Tags",
+        "style": "Heading 2"
+      },
+      {
+        "text": "Text formatting means changing how the text looks on the webpage — like making it bold, italic, underlined, big, small, or colored.",
+        "style": "Normal"
+      },
+      {
+        "text": "HTML provides simple tags to highlight or style important parts of text.",
+        "style": "Normal"
+      },
+      {
+        "text": "🔖 Common Formatting Tags in HTML",
+        "style": "Normal"
+      },
+      {
+        "text": "🧪 Mini Example Using Formatting Tags",
+        "style": "Normal"
+      },
+      {
+        "text": "Note: Formatting tags can also be used inside other tags, like paragraphs (<p>) or headings (<h1>).",
+        "style": "Normal"
+      },
+      {
+        "text": "🧱 Basic Page Layout in HTML",
+        "style": "Normal"
+      },
+      {
+        "text": "Page layout means how content is arranged on a web page — like sections, boxes, breaks, and alignment.",
+        "style": "Normal"
+      },
+      {
+        "text": "In HTML, we use special tags to divide the page into parts, which makes the content neat and organized.",
+        "style": "Normal"
+      },
+      {
+        "text": "🔖 Common Layout Tags:",
+        "style": "Normal"
+      },
+      {
+        "text": "🧪 Mini Example of Layout Tags",
+        "style": "Normal"
+      },
+      {
+        "text": "📝 Mini Practical Activity – Let’s Build a Simple Web Page",
+        "style": "Normal"
+      },
+      {
+        "text": "🎯 Objective:",
+        "style": "Normal"
+      },
+      {
+        "text": "Students will create a basic HTML web page using the tags they learned in this lesson.",
+        "style": "Normal"
+      },
+      {
+        "text": "Type the following HTML code in VS Code, save it as index.html, and open it in any web browser.",
+        "style": "Normal"
+      },
+      {
+        "text": "Students can change the topic from “Football” to any hobby of their choice — like cricket, reading, painting, etc.",
+        "style": "Normal"
+      },
+      {
+        "text": "Fill in the Blanks:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "HTML stands for ________________________________.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The <img> tag is used to insert a ______________.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "To create a link, we use the ______________ tag.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "The <title> tag appears in the _______________ of the browser.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "<br> is used to create a _________________.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Match the Following:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Short Questions",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "What is HTML used for?",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Write the basic structure of an HTML page.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Name any 3 common formatting tags and their purpose.",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Why do we use Visual Studio Code for writing HTML?",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "How can we insert an image and a link in a web page?",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "Assignment & Activity:",
+        "style": "List Paragraph"
+      },
+      {
+        "text": "🎯 Create a personal website using HTML. Add your name, a short paragraph about yourself, an image (your favorite object), and a link to a website you like. Use at least 5 different HTML tags.",
+        "style": "List Paragraph"
+      }
+    ],
+    "headings": [
+      "📘 What is HTML?",
+      "🖥️ Code Editor (VS Code)",
+      "🌐 Uses of HTML",
+      "🏗️ Structure of an HTML Page",
+      "🏗️ Structure of an HTML Page",
+      "🖼️ Structure of an HTML Page",
+      "✍️ Formatting Text with HTML Tags"
+    ]
+  }
+}
